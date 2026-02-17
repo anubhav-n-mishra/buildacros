@@ -1,0 +1,198 @@
+{
+  "categories": [
+    {
+      "id": "business_website",
+      "label": "Business Website",
+      "description": "A professional web presence with modern architecture, CMS integration, and conversion-optimized design.",
+      "icon": "Globe",
+      "basePriceRange": [250000, 1500000]
+    },
+    {
+      "id": "ecommerce_platform",
+      "label": "E-Commerce Platform",
+      "description": "Full-featured commerce engine with inventory management, payment processing, and order fulfillment.",
+      "icon": "ShoppingCart",
+      "basePriceRange": [500000, 3000000]
+    },
+    {
+      "id": "saas_mvp",
+      "label": "SaaS MVP",
+      "description": "Minimum viable product with authentication, subscription billing, and core feature set for market validation.",
+      "icon": "Layers",
+      "basePriceRange": [750000, 5000000]
+    },
+    {
+      "id": "internal_tool",
+      "label": "Internal Tool",
+      "description": "Custom operational software with role-based access, workflows, and integrations with existing systems.",
+      "icon": "Wrench",
+      "basePriceRange": [400000, 2500000]
+    },
+    {
+      "id": "landing_funnel",
+      "label": "Landing Funnel",
+      "description": "High-conversion landing pages with A/B testing capability, analytics, and lead capture automation.",
+      "icon": "Target",
+      "basePriceRange": [150000, 800000]
+    }
+  ],
+  "tiers": [
+    {
+      "id": "starter",
+      "label": "Starter",
+      "description": "Essential foundation. Clean architecture with core modules only.",
+      "features": [
+        "Core architecture setup",
+        "Responsive design system",
+        "Basic deployment pipeline",
+        "Standard documentation"
+      ],
+      "priceMultiplier": 1.0,
+      "timelineMultiplier": 1.0
+    },
+    {
+      "id": "growth",
+      "label": "Growth",
+      "description": "Production-ready. Extended modules, integrations, and infrastructure.",
+      "features": [
+        "Everything in Starter",
+        "Advanced module selection",
+        "CI/CD pipeline",
+        "Performance optimization",
+        "Analytics integration",
+        "Priority support"
+      ],
+      "priceMultiplier": 1.5,
+      "timelineMultiplier": 1.3,
+      "recommended": true
+    },
+    {
+      "id": "advanced",
+      "label": "Advanced",
+      "description": "Enterprise-grade. Full module suite, custom integrations, and scalable architecture.",
+      "features": [
+        "Everything in Growth",
+        "Full module access",
+        "Custom integrations",
+        "Load testing & optimization",
+        "Security audit",
+        "Architecture documentation",
+        "Post-launch support (30 days)"
+      ],
+      "priceMultiplier": 2.2,
+      "timelineMultiplier": 1.6
+    }
+  ],
+  "modules": [
+    {
+      "id": "user_management",
+      "label": "User Management Module",
+      "description": "Authentication, registration, profile management, and session handling with email/OAuth support.",
+      "scopeLimits": ["Up to 10,000 users", "Email + 2 OAuth providers", "Basic profile fields"],
+      "basePrice": 200000,
+      "timelineWeeks": 2,
+      "dependencies": [],
+      "tierAvailability": ["starter", "growth", "advanced"],
+      "icon": "Users"
+    },
+    {
+      "id": "payments",
+      "label": "Payments Module",
+      "description": "Payment processing with Stripe/Razorpay integration, invoicing, and transaction history.",
+      "scopeLimits": ["Single currency", "One payment provider", "Basic invoicing"],
+      "basePrice": 300000,
+      "timelineWeeks": 3,
+      "dependencies": ["user_management"],
+      "tierAvailability": ["starter", "growth", "advanced"],
+      "icon": "CreditCard"
+    },
+    {
+      "id": "cms_engine",
+      "label": "CMS Engine",
+      "description": "Content management system with rich text editing, media library, and content scheduling.",
+      "scopeLimits": ["Up to 5 content types", "Basic media management", "Markdown + Rich text"],
+      "basePrice": 250000,
+      "timelineWeeks": 3,
+      "dependencies": [],
+      "tierAvailability": ["starter", "growth", "advanced"],
+      "icon": "FileText"
+    },
+    {
+      "id": "admin_control",
+      "label": "Admin Control Suite",
+      "description": "Administrative dashboard with user management, content moderation, and system configuration.",
+      "scopeLimits": ["Core admin views", "Basic CRUD operations", "System settings panel"],
+      "basePrice": 350000,
+      "timelineWeeks": 3,
+      "dependencies": ["user_management"],
+      "tierAvailability": ["growth", "advanced"],
+      "icon": "Shield"
+    },
+    {
+      "id": "rbac",
+      "label": "Role-Based Access",
+      "description": "Granular permission system with custom roles, team management, and access control lists.",
+      "scopeLimits": ["Up to 5 custom roles", "Resource-level permissions", "Team invitations"],
+      "basePrice": 200000,
+      "timelineWeeks": 2,
+      "dependencies": ["user_management"],
+      "tierAvailability": ["growth", "advanced"],
+      "icon": "Lock"
+    },
+    {
+      "id": "analytics",
+      "label": "Analytics Layer",
+      "description": "Event tracking, dashboard analytics, custom reporting, and data export capabilities.",
+      "scopeLimits": ["Core event tracking", "5 dashboard widgets", "CSV export"],
+      "basePrice": 250000,
+      "timelineWeeks": 2,
+      "dependencies": [],
+      "tierAvailability": ["growth", "advanced"],
+      "icon": "BarChart3"
+    },
+    {
+      "id": "automation",
+      "label": "Automation Engine",
+      "description": "Workflow automation with triggers, scheduled tasks, email notifications, and webhook support.",
+      "scopeLimits": ["Up to 10 automation rules", "Email + webhook actions", "Cron scheduling"],
+      "basePrice": 400000,
+      "timelineWeeks": 4,
+      "dependencies": ["user_management"],
+      "tierAvailability": ["growth", "advanced"],
+      "icon": "Zap"
+    },
+    {
+      "id": "ai_assist",
+      "label": "AI Assist Layer",
+      "description": "AI-powered features including content generation, smart search, and recommendation engine.",
+      "scopeLimits": ["OpenAI integration", "Basic content generation", "Semantic search"],
+      "basePrice": 500000,
+      "timelineWeeks": 4,
+      "dependencies": [],
+      "tierAvailability": ["advanced"],
+      "icon": "Brain"
+    },
+    {
+      "id": "ecommerce_core",
+      "label": "E-Commerce Core",
+      "description": "Product catalog, cart system, checkout flow, inventory tracking, and order management.",
+      "scopeLimits": ["Up to 1,000 products", "Single storefront", "Basic inventory"],
+      "basePrice": 450000,
+      "timelineWeeks": 5,
+      "dependencies": ["payments"],
+      "tierAvailability": ["starter", "growth", "advanced"],
+      "icon": "Package"
+    },
+    {
+      "id": "api_integration",
+      "label": "API Integration Layer",
+      "description": "REST/GraphQL API development, third-party integrations, and webhook management.",
+      "scopeLimits": ["Up to 5 integrations", "REST API", "Rate limiting"],
+      "basePrice": 300000,
+      "timelineWeeks": 3,
+      "dependencies": [],
+      "tierAvailability": ["starter", "growth", "advanced"],
+      "icon": "Plug"
+    }
+  ]
+}
